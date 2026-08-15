@@ -1,8 +1,5 @@
 # Academic Homepage Template
 
-This is a simple single-page academic homepage template inspired by:
-
-- `https://liangsirui0205.github.io/`
 
 Files:
 
